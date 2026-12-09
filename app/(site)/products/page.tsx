@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: "All Products | Finding Treasures 4 U",
   description:
     "Browse our full collection of authenticated antiques, furnishings, weathervanes, and collectables.",
+  // Pagination (?page=) and search (?q=) variants all canonicalize back to
+  // the plain listing page, so those variations aren't treated as separate
+  // duplicate pages.
+  alternates: { canonical: "/products" },
 };
 
 export default async function AllProductsPage({

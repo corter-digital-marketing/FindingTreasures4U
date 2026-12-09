@@ -32,6 +32,7 @@ export const metadata: Metadata = {
   // their own (namely the homepage).
   title: TITLE,
   description: DESCRIPTION,
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "Finding Treasures 4 U",
